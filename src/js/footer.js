@@ -2,26 +2,24 @@ import { profile } from "../content";
 import { socials } from "./links";
 
 const Footer = () => (
-  <footer id="contact" className="contact">
-    <div className="wrap">
+  <footer id="contact">
+    <div className="section wrap">
       <h2>Contact</h2>
-      <p className="contact-main">
-        <a href={`mailto:${profile.email}`}>{profile.email}</a>
-        <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer">
-          Message on WhatsApp
-        </a>
-      </p>
-      <div className="contact-end">
-        <ul>
+      <div>
+        <p className="contact-mail">
+          <a href={`mailto:${profile.email}`}>{profile.email}</a>
+        </p>
+        <p className="links">
+          <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer">
+            WhatsApp
+          </a>
           {socials.map(({ name, url }) => (
-            <li key={name}>
-              <a href={url} target="_blank" rel="noopener noreferrer">
-                {name}
-              </a>
-            </li>
+            <a key={name} href={url} target="_blank" rel="noopener noreferrer">
+              {name}
+            </a>
           ))}
-        </ul>
-        <p>RenkoPras &copy; All rights reserved.</p>
+        </p>
+        <p className="quiet copyright">RenkoPras &copy; All rights reserved.</p>
       </div>
     </div>
   </footer>

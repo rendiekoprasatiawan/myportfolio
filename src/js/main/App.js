@@ -10,11 +10,9 @@ import Footer from "../footer";
 function App() {
   return (
     <>
-      <div className="top">
-        <Navbar />
-        <Hero />
-      </div>
+      <Navbar />
       <main>
+        <Hero />
         <About />
         <Experience />
         <Projects />

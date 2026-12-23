@@ -1,16 +1,16 @@
 import { education } from "../content";
 
 const Education = () => (
-  <section id="education" className="education wrap">
+  <section id="education" className="section wrap">
     <h2>Education</h2>
-    <ul>
+    <dl className="rows">
       {education.map(({ school, detail }) => (
-        <li key={school}>
-          <h3>{school}</h3>
-          <p>{detail}</p>
-        </li>
+        <div key={school}>
+          <dt>{school}</dt>
+          <dd>{detail}</dd>
+        </div>
       ))}
-    </ul>
+    </dl>
   </section>
 );
 

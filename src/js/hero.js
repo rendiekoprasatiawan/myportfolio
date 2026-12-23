@@ -1,7 +1,7 @@
 import React from "react";
 import { greetings, profile } from "../content";
-import Cartons from "./cartons";
 import { linkedin } from "./links";
+import StillLife from "./stilllife";
 
 const Greeting = () => {
   const [index, setIndex] = React.useState(0);
@@ -15,33 +15,31 @@ const Greeting = () => {
     return () => clearInterval(timer);
   }, []);
 
-  return <p className="greeting">{greetings[index]}</p>;
+  return (
+    <p className="greeting">
+      <span key={index}>{greetings[index]}</span>
+    </p>
+  );
 };
 
 const Hero = () => (
-  <>
-    <div className="hero wrap">
-      <h1>
-        <span className="sr-only">{profile.name}</span>
-        <Cartons />
-      </h1>
+  <section className="hero wrap">
+    <div className="hero-text">
+      <Greeting />
+      <h1>I am {profile.name}.</h1>
+      <p className="headline">{profile.headline}</p>
+      <p className="links">
+        <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer">
+          WhatsApp
+        </a>
+        <a href={`mailto:${profile.email}`}>Email</a>
+        <a href={linkedin} target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
+      </p>
     </div>
-    <div className="floor">
-      <div className="wrap intro">
-        <Greeting />
-        <p className="headline">{profile.headline}</p>
-        <p className="intro-links">
-          <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer">
-            WhatsApp
-          </a>
-          <a href={`mailto:${profile.email}`}>Email</a>
-          <a href={linkedin} target="_blank" rel="noopener noreferrer">
-            LinkedIn
-          </a>
-        </p>
-      </div>
-    </div>
-  </>
+    <StillLife />
+  </section>
 );
 
 export default Hero;

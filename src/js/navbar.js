@@ -9,12 +9,12 @@ const sections = [
 
 const Navbar = () => (
   <header className="nav wrap">
-    <a className="logo" href="#home" aria-label="RenkoPras">
-      RenkoPr&lt;&gt;s
+    <a className="logo" href="#home">
+      RenkoPras
     </a>
     <nav aria-label="Sections">
       {sections.map(([id, label]) => (
-        <a key={id} href={`#${id}`}>
+        <a key={id} href={`#${id}`} className={`to-${id}`}>
           {label}
         </a>
       ))}
