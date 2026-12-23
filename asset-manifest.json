@@ -1,27 +1,24 @@
 {
   "files": {
-    "main.css": "/myportfolio/static/css/main.29acf750.chunk.css",
-    "main.js": "/myportfolio/static/js/main.c669c54f.chunk.js",
-    "main.js.map": "/myportfolio/static/js/main.c669c54f.chunk.js.map",
+    "main.css": "/myportfolio/static/css/main.6055d80c.chunk.css",
+    "main.js": "/myportfolio/static/js/main.476a501a.chunk.js",
+    "main.js.map": "/myportfolio/static/js/main.476a501a.chunk.js.map",
     "runtime-main.js": "/myportfolio/static/js/runtime-main.2b2c3c95.js",
     "runtime-main.js.map": "/myportfolio/static/js/runtime-main.2b2c3c95.js.map",
-    "static/css/2.5c573378.chunk.css": "/myportfolio/static/css/2.5c573378.chunk.css",
-    "static/js/2.44168c71.chunk.js": "/myportfolio/static/js/2.44168c71.chunk.js",
-    "static/js/2.44168c71.chunk.js.map": "/myportfolio/static/js/2.44168c71.chunk.js.map",
+    "static/js/2.ad119ea7.chunk.js": "/myportfolio/static/js/2.ad119ea7.chunk.js",
+    "static/js/2.ad119ea7.chunk.js.map": "/myportfolio/static/js/2.ad119ea7.chunk.js.map",
     "index.html": "/myportfolio/index.html",
-    "static/css/2.5c573378.chunk.css.map": "/myportfolio/static/css/2.5c573378.chunk.css.map",
-    "static/css/main.29acf750.chunk.css.map": "/myportfolio/static/css/main.29acf750.chunk.css.map",
-    "static/js/2.44168c71.chunk.js.LICENSE.txt": "/myportfolio/static/js/2.44168c71.chunk.js.LICENSE.txt",
+    "static/css/main.6055d80c.chunk.css.map": "/myportfolio/static/css/main.6055d80c.chunk.css.map",
+    "static/js/2.ad119ea7.chunk.js.LICENSE.txt": "/myportfolio/static/js/2.ad119ea7.chunk.js.LICENSE.txt",
     "static/media/kpu.e6f7cc7e.png": "/myportfolio/static/media/kpu.e6f7cc7e.png",
     "static/media/portfolio v2.5ca2b81a.png": "/myportfolio/static/media/portfolio v2.5ca2b81a.png",
-    "static/media/renkopras.88df208d.png": "/myportfolio/static/media/renkopras.88df208d.png",
+    "static/media/rendi.e1e7d683.jpg": "/myportfolio/static/media/rendi.e1e7d683.jpg",
     "static/media/siberkad.1f5ad92e.png": "/myportfolio/static/media/siberkad.1f5ad92e.png"
   },
   "entrypoints": [
     "static/js/runtime-main.2b2c3c95.js",
-    "static/css/2.5c573378.chunk.css",
-    "static/js/2.44168c71.chunk.js",
-    "static/css/main.29acf750.chunk.css",
-    "static/js/main.c669c54f.chunk.js"
+    "static/js/2.ad119ea7.chunk.js",
+    "static/css/main.6055d80c.chunk.css",
+    "static/js/main.476a501a.chunk.js"
   ]
 }
