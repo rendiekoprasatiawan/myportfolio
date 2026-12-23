@@ -3,7 +3,7 @@
 export const profile = {
   name: "Rendi Eko Prasatiawan",
   headline:
-    "Computer Science graduate with hands-on experience in information systems, IT support, and web development.",
+    "Computer Science graduate with practical experience in information systems, IT support, and web development.",
   email: "rendiekoprasatiawan99@gmail.com",
   whatsapp: "https://wa.me/6281367682868",
   about: [
