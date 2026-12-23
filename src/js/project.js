@@ -6,7 +6,7 @@ const projects = [
   {
     image: kpu,
     title: "Mail Management",
-    text: "An information system for incoming and outgoing mail at the Lampung Provincial Election Commission.",
+    text: "An information system for incoming and outgoing mail at the Lampung Provincial General Elections Commission.",
     tech: "Laravel, PHP, jQuery, Bootstrap",
   },
   {
@@ -18,7 +18,7 @@ const projects = [
   {
     image: portfolio,
     title: "Portfolio",
-    text: "Earlier versions of this website, rebuilt over the years.",
+    text: "Earlier versions of this website, which I have rebuilt several times.",
     tech: "HTML, CSS, JavaScript, Bootstrap, React",
   },
 ];
