@@ -2,7 +2,7 @@ import { profile } from "../content";
 import { socials } from "./links";
 
 const Footer = () => (
-  <footer id="contact">
+  <footer id="contact" className="bottom">
     <div className="section wrap">
       <h2>Contact</h2>
       <div>
