@@ -34,7 +34,7 @@ const Footer = () => (
               target="_blank"
               rel="noopener noreferrer"
             >
-              Message on WhatsApp
+              Message me on WhatsApp
             </a>
           </p>
         </div>

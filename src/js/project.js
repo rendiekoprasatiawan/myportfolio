@@ -18,7 +18,7 @@ const projects = [
   {
     image: portfolio,
     title: "Portfolio",
-    text: "Earlier versions of this website, rebuilt over the years.",
+    text: "Earlier versions of this website, which I have rebuilt several times.",
     tech: "HTML, CSS, JavaScript, Bootstrap, React",
   },
 ];
