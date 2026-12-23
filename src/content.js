@@ -37,9 +37,9 @@ export const experience = [
     type: "Full-time, on-site",
     period: "Jun 2025 – Present",
     points: [
-      "Achieved 100% of the 2026 sales growth target by driving daily execution and keeping the sales team focused on results.",
+      "Achieved 100% of the sales growth target in the 2026 annual operational plan by driving daily execution and keeping the sales team focused on results.",
       "Support and monitor sales performance across the area from an assigned Sales Point in West Jakarta.",
-      "Monitor the sales team's CMO, STT, and incentive programs and make sure they are carried out effectively.",
+      "Monitor the sales team's monthly credit orders, sales to trade, and incentive programs, and make sure they are carried out effectively.",
       "Keep products available during demand spikes and shortages by closely tracking stock movement and buffer stock.",
       "Turn market demand, sales trends, and competitor activity into fast, targeted sales actions.",
       "Coordinate promotional activities and communicate current and upcoming programs, including product launches and outlet openings.",
