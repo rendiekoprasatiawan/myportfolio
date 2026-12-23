@@ -1,5 +1,5 @@
 /* One typeface, three sizes: 17px text, 22px titles, 34px name.
-   Three colors, one per carton in the picture: blue header, white body,
+   Three colors, one per part of the page: blue header, white body,
    clay footer. */
 :root {
   --paper: #fcfcfb;
@@ -160,7 +160,7 @@ a:hover {
 /* Hero */
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(0, 420px);
+  grid-template-columns: minmax(0, 1fr) 240px;
   align-items: end;
   gap: 48px 96px;
   padding-top: 40px;
@@ -194,10 +194,13 @@ h1 {
   margin-block: 20px 28px;
 }
 
-.still-life {
+.portrait {
   display: block;
   width: 100%;
-  aspect-ratio: 6 / 7;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
 }
 
 /* Sections: a quiet heading on the left, content on the right */
@@ -372,8 +375,8 @@ h1 {
 
   .hero {
     grid-template-columns: minmax(0, 1fr);
-    gap: 40px;
-    padding-top: 32px;
+    gap: 28px;
+    padding-top: 24px;
   }
 
   h1 {
@@ -392,8 +395,9 @@ h1 {
     padding-top: 64px;
   }
 
-  .still-life {
-    aspect-ratio: 1;
+  .portrait {
+    order: -1;
+    width: 128px;
   }
 
   .section {

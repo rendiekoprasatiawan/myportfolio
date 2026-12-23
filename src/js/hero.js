@@ -1,7 +1,7 @@
 import React from "react";
 import { greetings, profile } from "../content";
 import { linkedin } from "./links";
-import StillLife from "./stilllife";
+import photo from "../images/rendi.jpg";
 
 const Greeting = () => {
   const [index, setIndex] = React.useState(0);
@@ -38,7 +38,7 @@ const Hero = () => (
         </a>
       </p>
     </div>
-    <StillLife />
+    <img className="portrait" src={photo} alt={profile.name} />
   </section>
 );
 
