@@ -428,6 +428,45 @@ h1 {
   }
 }
 
+/* Folded phones and very small screens */
+@media (max-width: 350px) {
+  .wrap {
+    width: calc(100% - 32px);
+  }
+
+  .nav,
+  .nav nav {
+    gap: 12px;
+  }
+
+  .nav a {
+    font-size: 0.9375rem;
+  }
+
+  .hero .links {
+    gap: 4px 18px;
+  }
+
+  .contact-mail {
+    font-size: 1.0625rem;
+  }
+}
+
+/* Large monitors: the whole page grows a little */
+@media (min-width: 1800px) {
+  html {
+    font-size: 120%;
+  }
+
+  .wrap {
+    width: 1300px;
+  }
+
+  .hero {
+    grid-template-columns: minmax(0, 1fr) 288px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
