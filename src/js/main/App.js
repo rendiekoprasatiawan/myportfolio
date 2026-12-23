@@ -1,20 +1,26 @@
-import Navbar from ".././navbar";
-import About from ".././about";
-import Education from ".././education";
-import Skills from ".././skill";
-import Projects from ".././project";
-import Footer from ".././footer";
+import Navbar from "../navbar";
+import Hero from "../hero";
+import About from "../about";
+import Experience from "../experience";
+import Projects from "../project";
+import Skills from "../skill";
+import Education from "../education";
+import Footer from "../footer";
 
 function App() {
   return (
-    <div>
+    <>
       <Navbar />
-      <About />
-      <Education />
-      <Skills />
-      <Projects />
+      <main>
+        <Hero />
+        <About />
+        <Experience />
+        <Projects />
+        <Skills />
+        <Education />
+      </main>
       <Footer />
-    </div>
+    </>
   );
 }
 
