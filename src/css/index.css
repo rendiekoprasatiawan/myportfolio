@@ -1,6 +1,6 @@
 /* One typeface, three sizes: 17px text, 22px titles, 34px name.
    Three colors, one per part of the page: blue header, white body,
-   clay footer. */
+   wine footer. */
 :root {
   --paper: #fcfcfb;
   --ink: #23262a;
@@ -9,8 +9,10 @@
   --blue: #38535f;
   --on-blue: #f6f5f1;
   --on-blue-quiet: #c3d0d4;
-  --clay: #d6b7a1;
-  --on-clay-quiet: #59453a;
+  --wine: #472533;
+  --on-wine: #f8efe9;
+  --on-wine-quiet: #d3b5b4;
+  --apricot: #f0b08c;
 }
 
 *,
@@ -325,37 +327,79 @@ h1 {
   color: var(--quiet);
 }
 
-/* Contact */
+/* Footer */
 .bottom {
   margin-top: 144px;
-  background: var(--clay);
+  padding-block: 96px 32px;
+  background: var(--wine);
+  color: var(--on-wine);
 }
 
-.bottom .section {
-  padding-top: 88px;
+.bottom-main {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+  gap: 48px 32px;
 }
 
-.bottom h2,
-.bottom .quiet {
-  color: var(--on-clay-quiet);
+.bottom h2 {
+  color: var(--on-wine);
+  font-size: 2.125rem;
+  font-weight: 350;
+  letter-spacing: -0.012em;
+  line-height: 1.2;
+}
+
+.bottom h3 {
+  margin-bottom: 8px;
+  color: var(--on-wine-quiet);
+  font-size: 1.0625rem;
 }
 
 .bottom a {
-  text-decoration-color: #a3806a;
+  display: inline-block;
+  padding-block: 6px;
+  text-decoration-color: transparent;
 }
 
 .bottom a:hover {
-  text-decoration-color: currentColor;
+  text-decoration-color: var(--apricot);
 }
 
-.contact-mail {
-  margin-bottom: 12px;
+.bottom :focus-visible {
+  outline-color: var(--apricot);
+}
+
+.bottom-note {
+  margin-top: 10px;
+  text-wrap: balance;
+  color: var(--on-wine-quiet);
+}
+
+.bottom-mail {
+  margin-top: 28px;
+  color: var(--apricot);
   font-size: 1.375rem;
   line-height: 1.3;
 }
 
-.copyright {
-  padding-block: 96px 40px;
+.bottom .bottom-mail a {
+  text-decoration-color: #96604f;
+}
+
+.bottom .bottom-mail a:hover {
+  text-decoration-color: currentColor;
+}
+
+.bottom-end {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 32px;
+  margin-top: 88px;
+  padding-top: 20px;
+  border-top: 1px solid #6d4553;
+  color: var(--on-wine-quiet);
 }
 
 @media (max-width: 760px) {
@@ -391,10 +435,23 @@ h1 {
 
   .bottom {
     margin-top: 96px;
+    padding-top: 72px;
   }
 
-  .bottom .section {
-    padding-top: 64px;
+  .bottom-main {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .bottom-main > :first-child {
+    grid-column: 1 / -1;
+  }
+
+  .bottom h2 {
+    font-size: 1.6875rem;
+  }
+
+  .bottom-end {
+    margin-top: 56px;
   }
 
   .headline {
@@ -423,7 +480,7 @@ h1 {
     grid-template-columns: minmax(0, 1fr);
   }
 
-  .contact-mail {
+  .bottom-mail {
     font-size: 1.25rem;
   }
 }
@@ -447,7 +504,7 @@ h1 {
     gap: 4px 18px;
   }
 
-  .contact-mail {
+  .bottom-mail {
     font-size: 1.0625rem;
   }
 }

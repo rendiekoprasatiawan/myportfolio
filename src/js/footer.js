@@ -1,27 +1,51 @@
 import { profile } from "../content";
-import { socials } from "./links";
+import { profiles, socials } from "./links";
+
+const LinkList = ({ title, items }) => (
+  <div>
+    <h3>{title}</h3>
+    <ul>
+      {items.map(({ name, url }) => (
+        <li key={name}>
+          <a href={url} target="_blank" rel="noopener noreferrer">
+            {name}
+          </a>
+        </li>
+      ))}
+    </ul>
+  </div>
+);
 
 const Footer = () => (
   <footer id="contact" className="bottom">
-    <div className="section wrap">
-      <h2>Contact</h2>
-      <div>
-        <p className="contact-mail">
-          <a href={`mailto:${profile.email}`}>{profile.email}</a>
-        </p>
-        <p className="links">
-          <a href={profile.whatsapp} target="_blank" rel="noopener noreferrer">
-            WhatsApp
-          </a>
-          {socials.map(({ name, url }) => (
-            <a key={name} href={url} target="_blank" rel="noopener noreferrer">
-              {name}
+    <div className="wrap">
+      <div className="bottom-main">
+        <div>
+          <h2>Get in touch</h2>
+          <p className="bottom-note">
+            Questions about my projects or experience are welcome.
+          </p>
+          <p className="bottom-mail">
+            <a href={`mailto:${profile.email}`}>{profile.email}</a>
+          </p>
+          <p>
+            <a
+              href={profile.whatsapp}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Message on WhatsApp
             </a>
-          ))}
+          </p>
+        </div>
+        <LinkList title="Profiles" items={profiles} />
+        <LinkList title="Social" items={socials} />
+      </div>
+      <div className="bottom-end">
+        <p>
+          &copy; {new Date().getFullYear()} REP, {profile.name}
         </p>
-        <p className="quiet copyright">
-          REP, {profile.name} &copy; All rights reserved.
-        </p>
+        <a href="#home">Back to top</a>
       </div>
     </div>
   </footer>
