@@ -19,7 +19,9 @@ const Footer = () => (
             </a>
           ))}
         </p>
-        <p className="quiet copyright">RenkoPras &copy; All rights reserved.</p>
+        <p className="quiet copyright">
+          REP, {profile.name} &copy; All rights reserved.
+        </p>
       </div>
     </div>
   </footer>

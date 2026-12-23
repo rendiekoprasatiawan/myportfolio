@@ -10,7 +10,7 @@ const sections = [
 const Navbar = () => (
   <header className="nav wrap">
     <a className="logo" href="#home">
-      RenkoPras
+      REP
     </a>
     <nav aria-label="Sections">
       {sections.map(([id, label]) => (
