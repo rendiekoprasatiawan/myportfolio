@@ -9,5 +9,5 @@ export const profiles = [
 export const socials = [
   { name: "Instagram", url: "https://www.instagram.com/rendiekoprasatiawan" },
   { name: "Facebook", url: "https://web.facebook.com/rendiekoprasatiawan" },
-  { name: "Twitter", url: "https://twitter.com/rendiekoprstwn" },
+  { name: "X", url: "https://x.com/pravathesis" },
 ];
