@@ -4,16 +4,16 @@ import portfolio from "../images/projects/portfolio v2.png";
 
 const projects = [
   {
+    image: kpu,
+    title: "Mail Management",
+    text: "An information system for incoming and outgoing mail at the Lampung Provincial Election Commission.",
+    tech: "Laravel, PHP, jQuery, Bootstrap",
+  },
+  {
     image: siberkad,
     title: "Lecture Filing",
     text: "A teaching handout module that lets lecturers create, manage, and share handouts in one place.",
     tech: "Laravel, PHP, JavaScript, Bootstrap",
-  },
-  {
-    image: kpu,
-    title: "Mail Management",
-    text: "Incoming and outgoing mail for the Lampung Provincial Election Commission.",
-    tech: "Laravel, PHP, jQuery, Bootstrap",
   },
   {
     image: portfolio,

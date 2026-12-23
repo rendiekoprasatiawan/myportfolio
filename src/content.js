@@ -3,14 +3,14 @@
 export const profile = {
   name: "Rendi Eko Prasatiawan",
   headline:
-    "I combine warehouse experience, field sales, and a Computer Science background to keep products available and territories growing.",
+    "Computer Science graduate with hands-on experience in information systems, IT support, and web development.",
   email: "rendiekoprasatiawan99@gmail.com",
   whatsapp: "https://wa.me/6281367682868",
   about: [
-    "As an Area Sales Promotion Representative at PT Indofood Fortuna Makmur, I run promotional programs, analyze market and territory performance, and work with cross-functional teams to keep stock at the right level across our Sales Points. I currently cover the Grogol Sales Point in West Jakarta, where I achieved 100% of my sales growth target in 2026.",
-    "I started on the operations side as a Warehouse Leader, managing inventory with FIFO and FEFO, maintaining 99% stock accuracy, and ensuring SOP compliance. That work led to my promotion into sales, and it still helps me spot stock issues before they affect sales.",
-    "I hold a Bachelor's degree in Computer Science from Universitas Lampung, and I use that analytical approach to plan territories and solve problems in the field.",
-    "Open to connecting with professionals in FMCG, sales, and supply chain.",
+    "I hold a Bachelor's degree in Computer Science from Universitas Lampung. I have built web-based information systems and supported the people who use them.",
+    "At Komisi Pemilihan Umum Provinsi Lampung, I designed and developed an information system for incoming and outgoing mail, and gave technical support to the Finance, General Affairs, and Logistics units. I also built a teaching handout module for a web-based lecture filing system with Laravel.",
+    "I currently work at PT Indofood Fortuna Makmur, where I started as a Warehouse Leader and was later promoted to area sales promotion. The work relies on accurate records, SOP compliance, and regular reporting, and I maintained 99% stock accuracy in the warehouse.",
+    "Open to connecting with professionals in information systems and technology.",
   ],
 };
 
@@ -82,33 +82,12 @@ export const experience = [
 
 export const skills = [
   {
-    group: "Sales and warehouse",
-    items: [
-      "Sales",
-      "Customer Service",
-      "Marketing",
-      "Sales promotion",
-      "Stock audits",
-      "FIFO and FEFO",
-    ],
-  },
-  {
-    group: "Ways of working",
-    items: [
-      "Analytical Skills",
-      "Attention to Detail",
-      "Leadership",
-      "Public speaking",
-      "Data processing",
-    ],
-  },
-  {
     group: "IT and administration",
     items: [
-      "Administration",
+      "IT Support",
       "System Administration",
       "Computer Operation",
-      "IT Support",
+      "Administration",
       "Quality Assurance",
       "Windows",
       "Linux (Ubuntu)",
@@ -143,6 +122,27 @@ export const skills = [
       "VirtualBox",
       "GitHub",
       "Git Bash",
+    ],
+  },
+  {
+    group: "Ways of working",
+    items: [
+      "Analytical Skills",
+      "Attention to Detail",
+      "Leadership",
+      "Public speaking",
+      "Data processing",
+    ],
+  },
+  {
+    group: "Sales and warehouse",
+    items: [
+      "Sales",
+      "Customer Service",
+      "Marketing",
+      "Sales promotion",
+      "Stock audits",
+      "FIFO and FEFO",
     ],
   },
   {

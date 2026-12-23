@@ -1,8 +1,8 @@
 const sections = [
   ["about", "About"],
-  ["experience", "Experience"],
   ["projects", "Projects"],
   ["skills", "Skills"],
+  ["experience", "Experience"],
   ["education", "Education"],
   ["contact", "Contact"],
 ];

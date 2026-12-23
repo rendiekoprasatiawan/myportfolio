@@ -16,9 +16,9 @@ function App() {
       </div>
       <main>
         <About />
-        <Experience />
         <Projects />
         <Skills />
+        <Experience />
         <Education />
       </main>
       <Footer />
