@@ -28,7 +28,7 @@ export const greetings = [
   "こんにちは,",
 ];
 
-// Newest first. `summary` is the short label used on the career path.
+// Newest first. A job without a `figure` shows the mail system screenshot.
 export const experience = [
   {
     id: "sales",
@@ -36,8 +36,10 @@ export const experience = [
     company: "PT Indofood Fortuna Makmur",
     type: "Full-time, on-site",
     period: "Jun 2025 – Present",
-    start: "2025",
-    summary: "Field sales",
+    figure: {
+      value: "100%",
+      label: "of the 2026 sales growth target, delivered",
+    },
     points: [
       "Delivered 100% of the 2026 AOP sales growth target by driving daily execution and keeping the sales team focused on results.",
       "Based at one assigned Sales Point in West Jakarta, supporting and monitoring sales performance across the area.",
@@ -55,8 +57,10 @@ export const experience = [
     company: "PT Indofood Fortuna Makmur",
     type: "Full-time, Jakarta",
     period: "Dec 2022 – Jun 2025",
-    start: "2022",
-    summary: "Warehouse",
+    figure: {
+      value: "99%",
+      label: "stock accuracy, kept through regular audits",
+    },
     points: [
       "Maintained 99% stock accuracy through regular stock audits, with full accountability for inventory and transactions.",
       "Enforced FIFO and FEFO rotation to protect product freshness and reduce expiry risk.",
@@ -76,8 +80,6 @@ export const experience = [
     company: "Komisi Pemilihan Umum Provinsi Lampung",
     type: "Internship, Lampung",
     period: "Dec 2018 – Feb 2019",
-    start: "2018",
-    summary: "IT support",
     points: [
       "Designed and developed a Management Information System for incoming and outgoing mail at the Lampung Provincial Election Commission, improving administrative efficiency and data traceability.",
       "Provided technical support to the Finance, General Affairs, and Logistics units, keeping daily work running smoothly.",
