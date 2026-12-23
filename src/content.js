@@ -7,8 +7,8 @@ export const profile = {
   email: "rendiekoprasatiawan99@gmail.com",
   whatsapp: "https://wa.me/6281367682868",
   about: [
-    "I hold a Bachelor's degree in Computer Science from Universitas Lampung. I have built web-based information systems and supported the people who use them.",
-    "At Komisi Pemilihan Umum Provinsi Lampung, I designed and developed an information system for incoming and outgoing mail, and gave technical support to the Finance, General Affairs, and Logistics units. I also built a teaching handout module for a web-based lecture filing system with Laravel.",
+    "I hold a Bachelor's degree in Computer Science from the University of Lampung. I have built web-based information systems and supported the people who use them.",
+    "At the Lampung Provincial General Elections Commission (KPU), I designed and developed an information system for incoming and outgoing mail, and gave technical support to the Finance, General Affairs, and Logistics units. I also built a teaching handout module for a web-based lecture filing system with Laravel.",
     "I currently work at PT Indofood Fortuna Makmur, where I started as a Warehouse Leader and was later promoted to area sales promotion. The work relies on accurate records, SOP compliance, and regular reporting, and I maintained 99% stock accuracy in the warehouse.",
     "Open to connecting with professionals in information systems and technology.",
   ],
@@ -69,11 +69,11 @@ export const experience = [
   {
     id: "it-support",
     role: "Information Technology Support Assistant",
-    company: "Komisi Pemilihan Umum Provinsi Lampung",
+    company: "Lampung Provincial General Elections Commission (KPU)",
     type: "Internship, Lampung",
     period: "Dec 2018 – Feb 2019",
     points: [
-      "Designed and developed a Management Information System for incoming and outgoing mail at the Lampung Provincial Election Commission, improving administrative efficiency and data traceability.",
+      "Designed and developed a Management Information System for incoming and outgoing mail at the Lampung Provincial General Elections Commission, improving administrative efficiency and data traceability.",
       "Provided technical support to the Finance, General Affairs, and Logistics units, keeping daily work running smoothly.",
       "Installed, configured, and maintained software, operating systems, printers, and scanners.",
     ],
@@ -157,7 +157,7 @@ export const skills = [
 
 export const education = [
   {
-    school: "Universitas Lampung",
+    school: "University of Lampung",
     detail: "Bachelor's degree, Computer Science",
   },
   { school: "SMAN 1 OKU", detail: "High school" },
